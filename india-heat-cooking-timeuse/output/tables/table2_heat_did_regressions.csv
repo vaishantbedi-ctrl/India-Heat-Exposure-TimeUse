@@ -1,0 +1,12 @@
+Panel,Outcome_and_Sample,Beta_Minutes,SE_Clustered,CI95_Low,CI95_High,P_Value,R2_Full,N,District_Clusters
+DiD (Binary >=42 C),Outdoor Paid Work (All Employed),-3.08,5.44,-13.74,7.58,0.57123,0.2429,157179,628
+DiD (Binary >=42 C),Outdoor Paid Work (Agricultural Workers),-13.45,11.04,-35.09,8.2,0.22385,0.3453,55114,612
+DiD (Binary >=42 C),Outdoor Paid Work (Male Employed),-2.98,5.7,-14.16,8.19,0.60069,0.1445,119438,628
+DiD (Binary >=42 C),Outdoor Paid Work (Female Employed),-11.5,8.45,-28.06,5.05,0.17373,0.2546,37738,621
+DiD (Binary >=42 C),Total Outdoor Time (All Adults),-2.55,4.2,-10.78,5.68,0.54319,0.4895,293769,629
+DiD (Binary >=42 C),Unpaid Domestic + Care (Women),2.38,4.05,-5.55,10.31,0.55642,0.3855,149713,629
+DiD (Binary >=42 C),Sleep & Rest Time (All Adults),4.09,2.75,-1.3,9.49,0.13746,0.1383,293769,629
+Continuous (+1 SD Temp),Outdoor Paid Work (All Employed),-3.18,3.16,-9.38,3.03,0.31587,0.243,155045,620
+Continuous (+1 SD Temp),Outdoor Paid Work (Agricultural Workers),-10.8,6.11,-22.78,1.17,0.07748,0.3453,54283,604
+Continuous (+1 SD Temp),Total Outdoor Time (All Adults),-4.11,2.53,-9.07,0.85,0.10469,0.4896,290289,621
+Continuous (+1 SD Temp),Sleep & Rest Time (All Adults),2.25,1.82,-1.32,5.83,0.21724,0.1384,290289,621
